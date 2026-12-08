@@ -71,7 +71,7 @@ let cats = {}, sites = {}, loaded = false, formOpen = false, gotC = false, gotS 
 let editCat = null; // 編集中のカテゴリID
 let showHidden = false; // 「すべて表示」ボタンを押すまで、非表示設定のカテゴリは出さない（再読み込みで元に戻る）
 const visibleCat = c => !c.hidden || showHidden;
-const toggleBtn = all => all.some(c => c.hidden) ? `<button type="button" id="toggle-hidden">${showHidden ? "通常表示に戻す" : "すべて表示"}</button>` : "";
+const toggleBtn = all => all.some(c => c.hidden) ? `<button type="button" id="toggle-hidden">${showHidden ? "全表示" : "一部表示"}</button>` : "";
 function bindToggle(redraw) {
   const b = $("toggle-hidden");
   if (b) b.onclick = () => { showHidden = !showHidden; editCat = null; redraw(); };
