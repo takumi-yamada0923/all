@@ -28,9 +28,10 @@ th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--ln);overflo
 th{background:#e4eded;font-weight:600}
 /* 長い文字列はセル内で横スクロール */
 .sc{overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
-.c-order{width:5em}.c-cnt{width:5em}.c-link{width:4.5em}.c-ops{width:5em}
-.ops{display:flex;flex-direction:column;gap:4px}
-@media(max-width:600px){th,td{padding:7px 6px;font-size:13px}.c-order,.c-cnt{width:4em}.c-link{width:4em}.c-ops{width:4.5em}}
+.c-order{width:5em}.c-cnt{width:5em}.c-link{width:4.5em}.c-ops{width:8em}
+.ops{display:flex;gap:4px;flex-wrap:nowrap;align-items:center}
+.ops .sm{white-space:nowrap}
+@media(max-width:600px){th,td{padding:7px 6px;font-size:13px}.c-order,.c-cnt{width:4em}.c-link{width:4em}.c-ops{width:7.5em}.sm{padding:3px 6px}}
 .form{background:#fff;border:1px solid var(--ln);border-radius:6px;padding:14px 16px;display:grid;gap:12px;max-width:520px}
 label{display:grid;gap:4px;font-weight:600}
 input,select{font:inherit;padding:8px;border:1px solid var(--ln);border-radius:6px;background:#fff;color:var(--tx)}
